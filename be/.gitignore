@@ -1,0 +1,32 @@
+# =========================
+# Go / Gin
+# =========================
+# Binaries for programs and plugins
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Output of 'go build'
+/bin/
+/build/
+
+# Dependency directories (remove the comment below if using Go modules)
+# /vendor/
+
+# Go test binary
+*.test
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Swagger/OpenAPI generated files
+docs/
+swagger.json
+swagger.yaml
+
+# Editor directories and files
+*.swp
+*.swo
+*.DS_Store
